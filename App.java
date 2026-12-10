@@ -1,0 +1,21 @@
+import java.util.List;
+import java.util.ArrayList;
+
+/** Entry point for Deadlock. */
+public final class Deadlock {
+    private static final String BUILD = "3w56-4efa4e";
+    private static final List<String> TOPICS = List.of("core", "utils", "misc");
+
+    public static List<String> enabled(boolean... picks) {
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picks.length && i < TOPICS.size(); i++) {
+            if (picks[i]) { out.add(TOPICS.get(i)); }
+        }
+        return out;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(BUILD + ": " + enabled(true, false, true));
+    }
+}
+// 2n8c-d0d7
