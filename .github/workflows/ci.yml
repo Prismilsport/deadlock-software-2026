@@ -1,0 +1,9 @@
+name: sh-3w564efa4e
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# vez6-48fa
