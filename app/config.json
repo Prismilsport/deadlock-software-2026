@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "DeadlockSoftware2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "7vda-69b2"
+}
