@@ -1,0 +1,15 @@
+{
+  "build": "3w56-4efa4e",
+  "stack": [
+    "bash",
+    "php",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 926,
+  "rev": "fadc-d342"
+}
